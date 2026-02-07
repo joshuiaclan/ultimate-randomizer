@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e:*)",
+      "Bash(npm install:*)",
+      "Bash(npm ls:*)",
+      "Bash(dir /b D:Projectsultimate-team-randomizernode_moduleslightningcss-*)",
+      "Bash(npx next build:*)",
+      "Bash(dir:*)",
+      "Bash(where:*)",
+      "Bash(timeout 15 npx next dev:*)",
+      "Bash(wsl -e bash -c:*)",
+      "Bash(node scripts/install-lightningcss.js:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)"
+    ]
+  }
+}
